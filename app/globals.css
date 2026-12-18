@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fadeup { from { opacity:0; transform: translateY(8px);} to { opacity:1; transform:none;} }
+.fadeup { animation: fadeup .35s ease both; }
+@keyframes ballspin { 0%{transform:translateY(0) rotate(0)} 50%{transform:translateY(-14px) rotate(180deg)} 100%{transform:translateY(0) rotate(360deg)} }
+.ballspin { animation: ballspin .45s ease-in-out infinite; }
+@keyframes glowpulse { 0%,100%{box-shadow:0 0 0 0 rgba(250,204,21,.0)} 50%{box-shadow:0 0 42px 6px rgba(250,204,21,.45)} }
+.glowpulse { animation: glowpulse 1.1s ease-in-out infinite; }
